@@ -1,0 +1,106 @@
+body {margin:0;font-family:Arial, sans-serif;background:#f9f9f9;}
+header,footer {background:#fff;padding:10px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:8px;}
+.mark{background:#007bff;color:#fff;padding:6px 10px;border-radius:6px;}
+nav a{margin:0 8px;text-decoration:none;color:#333;}
+nav a:hover{color:#007bff;}
+nav .btn.small{padding:6px 12px;font-size:14px;}
+h1,h2{text-align:center;}
+section{padding:20px;}
+.bttn{opacity: 1;border:none;}
+.btn{background:#007bff;color:#fff;border:none;padding:10px 20px;border-radius:6px;cursor:pointer;}
+.btn:hover{background:#005fcc;}
+.storage{text-align:center;border:2px dashed #ccc;padding:20px;border-radius:10px;}
+.archive-container{display:flex;justify-content:center;}
+.archive{background:#fff;padding:10px;border-radius:8px;width:90%;max-width:800px;box-shadow:0 0 5px rgba(0,0,0,0.1);}
+.content img{width:120px;margin:5px;border-radius:6px;cursor:pointer;transition:transform .2s;}
+.content img:hover{transform:scale(1.05);}
+video#video{display:block;margin:0 auto;max-width:90%;border-radius:10px;}
+form{max-width:400px;margin:0 auto;display:flex;flex-direction:column;gap:10px;}
+label{display:flex;flex-direction:column;gap:4px;}
+
+/* Модальные окна */
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);justify-content:center;align-items:center;z-index:10;}
+.modal img{max-width:80%;max-height:80%;border-radius:10px;}
+.close{position:absolute;top:20px;right:30px;color:#fff;font-size:32px;cursor:pointer;}
+.login-box{background:#fff;padding:20px 30px;border-radius:10px;display:flex;flex-direction:column;gap:10px;position:relative;min-width:300px;}
+.login-box h2{text-align:center;margin-top:0;}
+.login-box input{padding:8px;border:1px solid #ccc;border-radius:6px;}
+
+/* Уникальные стили для слайдера */
+.my-slider-container {
+  position: relative;
+  width: 300px;
+  overflow: hidden;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  margin: 20px auto;
+  background: #f9f9f9;
+}
+
+.my-slider-wrapper { overflow: hidden; }
+
+.my-slider-track {
+  display: flex;
+  transition: transform 0.5s ease;
+  box-sizing: border-box;
+}
+
+.my-slide {
+  min-width: 300px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 50px;
+  background: #4caf50;
+  color: #fff;
+  user-select: none;
+  box-sizing: border-box;
+}
+
+/* Стрелки */
+.my-slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 24px;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.my-slider-prev { left: 10px; }
+.my-slider-next { right: 10px; }
+
+footer {
+  background: #fff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.contact-btn {
+  background: #007bff;
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.contact-btn:hover {
+  background: #005fcc;
+}

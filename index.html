@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Облачное хранилище фото и видео</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="mark">CL</div>
+      <div>
+        <div class="title">CloudLab</div>
+        <div class="subtitle">Фото • Видео</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#home">Главная</a>
+      <a href="#archives">Фотоархив</a>
+      <a href="#player">Видеоплеер</a>
+      <button id="loginBtn" class="btn small">Войти</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Уникальный слайдер -->
+    <div class="my-slider-container">
+      <div class="my-slider-wrapper">
+        <div class="my-slider-track">
+          <div class="my-slide">фото</div>
+          <div class="my-slide">удобно</div>
+          <div class="my-slide">круто</div>
+          <div class="my-slide">модно</div>
+          <div class="my-slide">надёжно</div>
+        </div>
+      </div>
+      <button class="my-slider-arrow my-slider-prev">&#10094;</button>
+      <button class="my-slider-arrow my-slider-next">&#10095;</button>
+    </div>
+
+    <section id="home">
+      <h1>Облачное хранилище фото и видео</h1>
+      <p>Загрузите фото. Фото можно сохранить в архив, видео — воспроизвести.</p>
+      <div class="storage" id="storage">
+        <p>Загрузите фото</p>
+        <button id="uploadBtn" class="bttn">Загрузить файлы</button>
+        <input id="fileInput" type="file" accept="image/*,video/*" multiple>
+      </div>
+    </section>
+
+    <section id="archives">
+      <h2>Фотоархив</h2>
+      <div class="archive-container">
+        <div class="archive">
+          <div id="photoArchive" class="content"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="player">
+      <h2>Видеоплеер</h2>
+      <video id="video" width="640" height="360" controls>
+        <source src="video_2025-10-06_13-27-25.mp4" type="video/mp4">
+        Ваш браузер не поддерживает видео.
+      </video>
+    </section>
+  </main>
+
+  <footer>
+    <p>CloudLab © 2025 | Пилипович Александр</p>
+      <a href="https://github.com/210906sasha" target="_blank" class="contact-btn">GitHub</a>
+    <a href="https://t.me/Darkushaaaaaaa" target="_blank" class="contact-btn">Telegram</a>
+  </footer>
+
+  <!-- Панель входа -->
+  <div id="loginPanel" class="modal">
+    <div class="login-box">
+      <span id="closeLogin" class="close">×</span>
+      <h2>Вход в аккаунт</h2>
+      <label>Логин<input id="loginName" type="text" required></label>
+      <label>Пароль<input id="loginPass" type="password" required></label>
+      <button id="confirmLogin" class="btn">Войти</button>
+    </div>
+  </div>
+
+  <!-- Просмотр фото -->
+  <div id="modal" class="modal">
+    <span id="closeModal" class="close">×</span>
+    <img id="modalImg">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
